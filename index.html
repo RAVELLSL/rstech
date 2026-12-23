@@ -192,7 +192,7 @@ em{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:40
 }
 @media(max-width:510px){.service-grid{grid-template-columns:minmax(0,1fr)}.card-art{aspect-ratio:2.6/1}.card-copy{padding:1.1rem 1.2rem 1rem}.card-copy h3{font-size:1.46rem}.card-copy p{margin:.4rem 0 .8rem}}
 @media(max-width:370px){.header-actions{gap:0}.brand{font-size:1.05rem}.student-link{padding:.4rem}.hero-actions .button{font-size:.82rem;gap:.35rem;padding:.65rem .55rem}.about-copy>p:not(.eyebrow){font-size:1rem}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 
 .pricing {
   padding-block: clamp(2.7rem, 4.5vw, 4.6rem);
@@ -504,14 +504,13 @@ html{scroll-padding-block:calc(var(--header-height) + 6px) calc(var(--dock-space
  html:not(.zoom):not(.simple) .service-card .card-art.newpic{background:linear-gradient(135deg,#d3b6ef,#efe4fd)}
 }
 @media(max-width:650px) and (orientation:portrait){
- .zoom .hero-photo{height:min(39vw,23svh)}
- .zoom .hero-photo img{object-position:50% 34%}
+ .zoom .hero-photo{height:min(49vw,27svh)}
+ .zoom .hero-photo img{object-position:50% 26%}
  .zoom .hero-actions .button{flex:1 1 auto;padding:.6rem .4rem}
  .zoom .hero-actions .icon{display:none}
  .zoom .hero-lede{line-height:1.38}
 }
 @media(max-width:365px) and (orientation:portrait){
- .zoom .hero-photo{height:18svh}
  .zoom .hero-label{display:none}
  .zoom .hero-inner{padding-top:.25rem}
  .zoom .hero h1{margin:.25rem 0 .45rem}
@@ -603,11 +602,11 @@ html.contrast :focus-visible,html.contrast .choice:focus-within{outline:3px soli
 }
 @media(max-width:700px){
  html:not(.zoom):not(.simple) .service-card .card-art.newpic img{object-fit:cover;transform:none}
- html:not(.zoom):not(.simple) .service-card:has(.newpic){grid-template-columns:32% minmax(0,1fr)}
+ html:not(.zoom):not(.simple) .service-card{grid-template-columns:32% minmax(0,1fr)}
  .card-copy h3{letter-spacing:-.035em}
 }
 @media(max-width:380px){
- html:not(.zoom):not(.simple) .service-card:has(.newpic){grid-template-columns:minmax(0,1fr)}
+ html:not(.zoom):not(.simple) .service-card{grid-template-columns:minmax(0,1fr)}
  html:not(.zoom):not(.simple) .service-card .card-art.newpic{aspect-ratio:2.35}
 }
 html.contrast .choice>span{border:1px solid white}
@@ -616,6 +615,23 @@ html.contrast .choice::after{z-index:1}
 #result .button,.lesson-actions .button{text-align:center}
 @media (max-width:700px) {
  .mobile-nav:not([hidden]){grid-template-columns:1fr}
+}
+/* Preserva nomes de planos e o enquadramento com letras ampliadas. */
+@media(max-width:420px){
+ .zoom .suggestion{padding:.8rem}
+ .zoom .suggestion h3{font-size:1.05rem;letter-spacing:-.025em}
+ .zoom .suggestion strong{font-size:1.04rem}
+ .zoom .suggestion .eyebrow{letter-spacing:.08em}
+ .zoom .suggestion .button{padding-inline:.5rem}
+}
+@media(max-width:365px) and (orientation:portrait){
+ .zoom .hero-photo img{object-position:50% 23%}
+}
+@media(max-width:380px){
+ html:not(.simple) .service-card{grid-template-columns:minmax(0,1fr)}
+ html:not(.simple) .service-card .card-art{aspect-ratio:2.35}
+ .section-desc{gap:0 .55rem}
+ html:not(.zoom) .section-desc a{font-size:.88rem}
 }
 </style>    
 </head>
