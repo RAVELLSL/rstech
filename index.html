@@ -208,40 +208,6 @@ em{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:40
   align-items: start;
   gap: clamp(1.5rem, 3.6vw, 3.9rem);
 }
-.price-table { width: 100%; border-collapse: collapse; table-layout: fixed; }
-.price-table caption {
-  padding-block: .7rem .85rem;
-  text-align: left;
-  font-weight: 650;
-  font-size: 1.35rem;
-  letter-spacing: -.035em;
-}
-.price-table th, .price-table td { text-align: left; vertical-align: top; }
-.price-table thead th {
-  padding: .65rem .35rem .65rem 0;
-  border-block: 1px solid var(--line);
-  font-size: .88rem;
-  font-weight: 550;
-  color: var(--muted);
-}
-.price-table thead th:last-child { width: 34%; }
-.price-table tbody th, .price-table tbody td {
-  padding: 1rem .45rem 1rem 0;
-  border-bottom: 1px solid var(--line);
-}
-.price-table tbody th { font-weight: 650; }
-.price-table tbody th span {
-  display: block;
-  margin-top: .3rem;
-  color: var(--muted);
-  font-weight: 400;
-  line-height: 1.5;
-}
-.price-table thead th:last-child, .price-table tbody td {
-  padding-right: 0;
-  text-align: right;
-}
-.price-table tbody td { color: #60377a; font-weight: 650; }
 .pricing-note { margin-top: 1.35rem; color: var(--muted); font-size: .94rem; }
 @media (max-width: 950px) {
   .pricing-tables { grid-template-columns: minmax(0, 1fr); }
@@ -249,7 +215,6 @@ em{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:40
 }
 @media (max-width: 450px) {
   .pricing-heading { align-items: flex-start; flex-direction: column; }
-  .price-table thead th:last-child { width: 35%; }
 }
 main>section{min-height:0}.hero{min-height:min(76vh,48rem)}.hero-actions{flex-wrap:wrap}
 .strip,.tint{background:#efe8f6}.strip{padding:1.5rem 0;color:#543269;font-size:.94rem}
@@ -271,7 +236,7 @@ main>section{min-height:0}.hero{min-height:min(76vh,48rem)}.hero-actions{flex-wr
 details{border-top:1px solid #9886a555}details:first-of-type{margin-top:1.6rem}summary{padding:1.15rem 0;cursor:pointer;font-weight:620;list-style:none;display:flex;justify-content:space-between;gap:1rem}summary:after{content:'＋'}details[open] summary:after{content:'−'}
 label{font-weight:600;display:block}select{width:100%;font:inherit;background:white;color:#271737;padding:.75rem;border:1px solid #907e9b;border-radius:.45rem;margin-top:.4rem}
 #quiz .grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr))}#quiz button,.detail-copy .button{margin-top:1rem}
-.reading{padding:2rem}.reading label{margin:1rem 0}#dock{position:fixed;right:1rem;bottom:1rem;z-index:5;display:flex;background:#116641;color:white;border-radius:2rem;box-shadow:0 3px 16px #18092433}#dock a{padding:.85rem 1.25rem;font-weight:620}#dock a+a{display:none}
+.reading{padding:2rem}.reading label{margin:1rem 0}#dock{position:fixed;right:1rem;bottom:1rem;z-index:5;display:flex;background:#116641;color:white;border-radius:2rem;box-shadow:0 3px 16px #18092433}#dock a{padding:.85rem 1.25rem;font-weight:620}
 .footer{padding-bottom:4rem}.footer-row{flex-wrap:wrap}
 .dark body,.dark main>section:not(.hero),.dark :is(.strip,.plan,.service-card,.modal,.detail-entry,.detail-copy,.about,.tint,.price-table){background:#211929;color:#faf6ff}
 .dark :is(.plan,.service-card,.modal,.detail-copy,.detail-entry){background:#33263e}
@@ -292,7 +257,7 @@ label{font-weight:600;display:block}select{width:100%;font:inherit;background:wh
 .hero{min-height:0}.hero h1{font-size:min(12vw,4rem)}.hero-lede{max-width:100%}
 .split,.service-grid,.grid{grid-template-columns:1fr}.strip .grid{grid-template-columns:1fr 1fr;gap:.8rem;font-size:.87rem}
 .header-row{gap:.25rem}.header-actions{gap:.15rem}.student-link .icon,.brand-mark{display:none}.brand{font-size:1rem}#prefs{padding:.45rem}.student-link{padding:.35rem;font-size:.8rem}
-#dock{bottom:0;right:0;left:0;border-radius:0;padding-bottom:env(safe-area-inset-bottom)}#dock a{flex:1;text-align:center;padding:.85rem .2rem;font-size:.9rem}#dock a+a{display:block;background:#321d42}
+#dock{bottom:0;right:0;left:0;border-radius:0;padding-bottom:env(safe-area-inset-bottom)}#dock a{flex:1;text-align:center;padding:.85rem .2rem;font-size:.9rem}
 .block h2{font-size:2.15rem}.section-desc{display:block;grid-column:1/-1}.plan .button{width:100%}.contact-row{flex-wrap:wrap}
 }
 @media(max-width:420px){.header-actions{margin-left:auto}}
@@ -402,7 +367,7 @@ html:has(dialog[open]) {overflow:hidden}
   summary::-webkit-details-marker {display:none}
   #dock {bottom:0;right:0;padding:0 env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);background:var(--night)}
   #dock a {display:flex;align-items:center;justify-content:center;min-height:50px;padding:.6rem .3rem;font-size:.95rem;line-height:1.25;background:#116641}
-  #dock a+a {display:flex;background:#422458}
+
   #dock:not([hidden]) {box-shadow:0 -3px 14px #18092424}
 }
 @media(max-width:650px) {
@@ -437,8 +402,6 @@ html:has(dialog[open]) {overflow:hidden}
   .service-card .card-copy {padding:.75rem}
   .card-copy h3 {font-size:1.08rem}
   .plan {padding:.9rem}
-  .price-table {font-size:.94rem}
-  .price-table thead th:last-child {width:39%}
 }
 @media(max-width:320px) {
   .topbar .brand {white-space:normal;max-width:62px}
@@ -465,8 +428,6 @@ html:has(dialog[open]) {overflow:hidden}
   .simple .hero-inner,.contrast .hero-inner {padding-top:1.5rem}
   .contrast .header-actions {gap:2px}
   .simple .service-card {display:block}
-  .zoom .price-table {font-size:.9rem}
-  .zoom .price-table thead th:last-child {width:42%}
 }
 /* Em telas baixas, manter o contato junto da apresentação. */
 @media(min-width:551px) and (max-width:1060px) and (max-height:480px) and (orientation:landscape) {
@@ -496,14 +457,183 @@ html:has(dialog[open]) {overflow:hidden}
   html.dark main .hero-actions .button-lilac span {color:#23152c!important}
   html.contrast main .hero-actions .button-lilac span {color:yellow!important}
 }
+/* Navegação e acesso à leitura */
+#prefs span{margin-left:.2em}
+.more-wrap{position:relative}
+#more-toggle,#read-menu{color:inherit;border:0;background:transparent;min-height:44px;font-size:.95rem}
+#more-toggle::after{content:"";display:inline-block;border:solid currentColor;border-width:0 1.5px 1.5px 0;padding:3px;margin:0 0 3px 9px;transform:rotate(45deg)}
+#more-toggle[aria-expanded=true]::after{transform:rotate(225deg);margin-bottom:0}
+#more-toggle.current,#more-toggle:hover,#read-menu{color:var(--lilac)}
+#more-links{position:absolute;right:0;top:calc(100% + .3rem);background:#24172d;border:1px solid #57436b;border-radius:.8rem;box-shadow:0 1rem 2rem #140d1c40;width:16rem;max-height:var(--section-height);overflow:auto;padding:.55rem}
+#more-links a{min-height:44px;height:auto;color:white;padding:.6rem .85rem;border-radius:.45rem}
+#more-links a:is(:hover,[aria-current]){background:#473059}
+#more-links a::after{display:none}
+#read-menu{grid-column:1/-1;text-align:left;padding:.6rem .2rem;font-weight:650}
+#dock a{border-radius:inherit}
+html{scroll-padding-block:calc(var(--header-height) + 6px) calc(var(--dock-space,0px) + 12px)}
+:where(summary,select,input,#result):focus-visible{outline:3px solid #9464bf;outline-offset:3px}
+.section-desc,.lesson-actions,.result-actions{display:flex;align-items:center;flex-wrap:wrap;gap:.7rem}
+.section-desc{max-width:none;gap:0 1.25rem}
+.section-desc a{display:inline-flex;align-items:center;min-height:44px}
+.section-desc a:hover{text-decoration:underline}
+.lesson-actions .button{max-width:100%}
+.detail-copy .lesson-actions .button{margin-top:0}
+.lesson-actions .button-outlined{background:transparent;color:inherit;border-color:currentColor}
+.deep .lesson-actions .button-outlined{color:#f4e4ff}
+#oficina .lesson-actions .button:hover{box-shadow:0 0 0 2px #ddc0f6}
+@media(min-width:1061px) and (max-width:1250px){
+ .desktop-nav{gap:1.15rem}.header-row{gap:.7rem}
+}
+@media(max-width:800px){#prefs span{display:none}}
+@media(min-width:651px) and (max-width:1060px) and (orientation:portrait){
+ .hero{min-height:clamp(28rem,67vw,39rem)}
+ .hero-inner{padding-block:2.6rem}
+ .hero-photo{width:54%}
+ .hero-photo img{transform:none;object-position:63% 18%}
+ .hero-lede,.hero-actions{max-width:48%}
+ .hero h1,.zoom .hero h1{font-size:min(6.6vw,4rem)}
+}
+@media(min-width:651px) and (max-width:1060px){
+ .hero-actions .long-label{display:none}
+ .hero-actions .button{padding-inline:.7rem}
+}
+@media(max-width:700px){
+ .section-desc{gap:0 .85rem}
+ .lesson-actions .button{width:100%}
+ .service-card .card-art.newpic img{object-position:center}
+ html:not(.zoom):not(.simple) .service-card .card-art.newpic{background:linear-gradient(135deg,#d3b6ef,#efe4fd)}
+}
+@media(max-width:650px) and (orientation:portrait){
+ .zoom .hero-photo{height:min(39vw,23svh)}
+ .zoom .hero-photo img{object-position:50% 34%}
+ .zoom .hero-actions .button{flex:1 1 auto;padding:.6rem .4rem}
+ .zoom .hero-actions .icon{display:none}
+ .zoom .hero-lede{line-height:1.38}
+}
+@media(max-width:365px) and (orientation:portrait){
+ .zoom .hero-photo{height:18svh}
+ .zoom .hero-label{display:none}
+ .zoom .hero-inner{padding-top:.25rem}
+ .zoom .hero h1{margin:.25rem 0 .45rem}
+ .zoom .hero-actions{margin-top:.65rem}
+ .zoom .hero-actions .button{font-size:.88rem}
+}
+@media(max-width:330px){
+ .topbar .brand{max-width:none;white-space:nowrap;font-size:14px;padding-left:0}
+ .header-actions .student-link{font-size:12px;padding-inline:4px}
+ .section-desc{font-size:.93rem}
+}
+/* Campos que mostram o texto integral, inclusive com ampliação */
+#quiz .grid{grid-template-columns:repeat(6,minmax(0,1fr));gap:1.15rem;align-items:start}
+#quiz label{grid-column:span 2}
+#quiz label:first-child,#quiz label:nth-child(4),#quiz label:nth-child(2),#quiz label:nth-child(3){grid-column:span 3}
+#quiz:has(select[name=tema]:enabled,select[name=tipo]:enabled) label{grid-column:span 2}
+.choice{position:relative;display:flex;align-items:center;min-height:48px;margin-top:.45rem}
+.choice>span{display:flex;align-items:center;min-height:48px;width:100%;background:#fff;color:#271737;border:1px solid #8a7798;border-radius:.55rem;padding:.72rem 2.25rem .72rem .85rem;line-height:1.4;overflow-wrap:normal}
+.choice::after{content:"";position:absolute;width:7px;height:7px;right:1rem;top:calc(50% - 6px);transform:rotate(45deg);border:solid #614474;border-width:0 2px 2px 0;pointer-events:none}
+.choice select{position:absolute;inset:0;margin:0;opacity:0;width:100%;height:100%;cursor:pointer}
+.choice:focus-within{outline:3px solid #8050a1;outline-offset:3px;border-radius:.6rem}
+#result{scroll-margin-block:1rem}
+#result:not(:empty){margin-top:1.5rem}
+.suggestion{padding:clamp(1rem,3vw,2rem);background:white;border:1px solid #c5aada;border-radius:1rem}
+.suggestion h3{font-size:1.4rem;margin:.55rem 0}
+.suggestion strong{font-size:1.2rem;color:#5b3276}
+.suggestion ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:.5rem 1rem;padding:1rem 0;list-style:none;border-block:1px solid #ad96be66}
+.review-note{font-size:.95rem}
+#quiz .result-actions .button{margin:0}
+.result-actions .revise{background:transparent;color:inherit;border-color:currentColor}
+.result-actions a.button{background:#116641;color:white}
+#comparar{border-block:1px solid #9985a9}
+#comparar summary{color:var(--purple);font-size:1.08rem}
+.comparison{border-collapse:collapse;width:100%;margin-bottom:1rem;text-align:left;overflow-wrap:normal}
+.comparison caption{text-align:left;font-weight:650;padding-bottom:.9rem}
+.comparison :is(th,td){text-align:left;vertical-align:top;padding:.9rem .7rem;border-top:1px solid #ad96be66}
+.comparison thead{background:#ede5f5}
+.comparison tbody th{color:var(--purple)}
+#valores .plan :is(strong,h3){overflow-wrap:normal}
+#valores .plan .button{max-width:100%;text-align:center}
+.on-demand{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(min-width:950px) and (max-width:1060px){
+ html:not(.simple):not(.zoom) .three{grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+ .plan{padding:1rem}.plan .button{padding-inline:.65rem}
+}
+@media(max-width:949px){
+ #quiz .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #quiz .grid label{grid-column:auto!important}
+ #quiz .grid label:first-child{grid-column:1/-1!important}
+}
+@media(max-width:700px){
+ #quiz .grid,.on-demand{grid-template-columns:minmax(0,1fr)}
+ .comparison th,.comparison td{padding-inline:0}
+}
+.zoom .on-demand,.simple #quiz .grid,.zoom #quiz .grid{grid-template-columns:minmax(0,1fr)}
+:is(.simple,.zoom) #quiz .grid label{grid-column:1!important}
+:is(.zoom,.simple) #quiz .grid{max-width:43rem}
+:is(.zoom,.simple) .plan .button{white-space:normal}
+.dark .suggestion,.dark .comparison thead{background:#322440}
+.dark #comparar summary,.dark .suggestion strong{color:#e7c9ff}
+html.dark #quiz .choice>span{background:#33263e;color:white!important;border-color:#cfb5e1}
+html:is(.dark,.contrast) .choice::after{border-color:white}
+html.contrast .suggestion strong{color:white}
+html.contrast :focus-visible,html.contrast .choice:focus-within{outline:3px solid yellow!important}
+@media(forced-colors:active){
+ .choice>span,.choice::after{display:none}
+ .choice select{position:static;opacity:1;height:auto}
+}
+/* O comparativo conserva a ordem das linhas no formato vertical. */
+:is(.zoom,.simple) .comparison{display:block}
+:is(.zoom,.simple) .comparison thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+:is(.zoom,.simple) .comparison :is(caption,tbody,tr,th,td){display:block}
+:is(.zoom,.simple) .comparison tbody tr{margin-top:1rem;border:1px solid #ad96be88;border-radius:.8rem;padding:.75rem}
+:is(.zoom,.simple) .comparison tbody :is(th,td){padding:.45rem .1rem}
+:is(.zoom,.simple) .comparison tbody th{border:0;font-size:1.05rem}
+:is(.zoom,.simple) .comparison td::before{display:block;content:attr(data-label);font-size:.9em;font-weight:650}
+@media(max-width:949px){
+ .comparison{display:block}
+ .comparison thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+ .comparison :is(caption,tbody,tr,th,td){display:block}
+ .comparison tbody tr{margin-top:1rem;border:1px solid #ad96be88;border-radius:.8rem;padding:.75rem}
+ .comparison tbody :is(th,td){padding:.45rem .1rem}
+ .comparison tbody th{border:0;font-size:1.05rem}
+ .comparison td::before{display:block;content:attr(data-label);font-size:.9em;font-weight:650}
+}
+@media(min-width:701px) and (max-width:1060px){
+ .header-actions{gap:.45rem}
+ #prefs{white-space:nowrap}
+}
+@media(max-width:700px){
+ html:not(.zoom):not(.simple) .service-card .card-art.newpic img{object-fit:cover;transform:none}
+ html:not(.zoom):not(.simple) .service-card:has(.newpic){grid-template-columns:32% minmax(0,1fr)}
+ .card-copy h3{letter-spacing:-.035em}
+}
+@media(max-width:380px){
+ html:not(.zoom):not(.simple) .service-card:has(.newpic){grid-template-columns:minmax(0,1fr)}
+ html:not(.zoom):not(.simple) .service-card .card-art.newpic{aspect-ratio:2.35}
+}
+html.contrast .choice>span{border:1px solid white}
+html.contrast .choice::after{z-index:1}
+#quiz .choice > span{overflow-wrap:break-word}
+#result .button,.lesson-actions .button{text-align:center}
+@media (max-width:700px) {
+ .mobile-nav:not([hidden]){grid-template-columns:1fr}
+}
 </style>    
 </head>
 <body>
 <a href="#principal" class="skip-link">Pular para o conteúdo</a>
 <header class="topbar">
     <div class="container header-row"><a class="brand" href="#inicio" aria-label="Prof. Ravell — início"><svg aria-hidden="true" focusable="false" class="icon brand-mark" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 27V5h13.7c5 0 8.6 3.2 8.6 7.7 0 4-2.6 6.7-6.5 7.5l7 6.8h-8.2L9.3 16.2h9.2c1.9 0 3.2-1.1 3.2-2.9 0-1.7-1.3-2.9-3.2-2.9h-7.8V27z" fill="currentColor" stroke="none"/><path d="M2.2 30.6 8.7 24v6.6z" fill="currentColor" stroke="none"/></svg><span>Prof. Ravell<span class="brand-period">.</span></span></a>
-        <nav class="desktop-nav" aria-label="Principal"><a href="#inicio" aria-current="location">Início</a><a href="#servicos">Serviços</a><a href="#valores">Planos</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a></nav>
-        <div class="header-actions"><button id="prefs" aria-label="Preferências de leitura">Aa</button><a class="student-link" href="https://rstech-plataforma.infinityfree.me/login" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m2 9 10-5 10 5-10 5L2 9Z"/><path d="M6 11v5c3.4 2.5 8.6 2.5 12 0v-5m4-1v5"/></svg>Área do Aluno</a>
+        <nav class="desktop-nav" aria-label="Principal"><a href="#inicio" aria-current="location">Início</a><a href="#servicos">Serviços</a><a href="#valores">Planos</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a>
+            <div class="more-wrap">
+                <button type="button" id="more-toggle" aria-expanded="false" aria-controls="more-links">Mais</button>
+                <div id="more-links" hidden>
+                    <a href="#oficina">Aulas de IA</a><a href="#metodo">Como funciona</a>
+                    <a href="#guia">Qual serviço escolher?</a><a href="#materiais">Guias gratuitos</a>
+                    <a href="#duvidas">Dúvidas</a>
+                </div>
+            </div>
+        </nav>
+        <div class="header-actions"><button id="prefs" aria-label="Preferências de leitura">Aa<span> Leitura</span></button><a class="student-link" href="https://rstech-plataforma.infinityfree.me/login" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m2 9 10-5 10 5-10 5L2 9Z"/><path d="M6 11v5c3.4 2.5 8.6 2.5 12 0v-5m4-1v5"/></svg>Área do Aluno</a>
         <button type="button" class="menu-toggle" aria-label="Abrir menu" aria-controls="mobile-nav" aria-expanded="false"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m6 6 12 12M6 18 18 6"/></svg></button></div>
     </div>
     <nav id="mobile-nav" class="mobile-nav" aria-label="Menu móvel" hidden>
@@ -512,6 +642,7 @@ html:has(dialog[open]) {overflow:hidden}
         <a href="#guia">Qual serviço escolher?</a><a href="#valores">Planos e valores</a>
         <a href="#sobre">Sobre o professor</a><a href="#materiais">Guias gratuitos</a>
         <a href="#duvidas">Dúvidas</a><a href="#contato">Contato</a>
+        <button type="button" id="read-menu">Aa · Ajustar texto e contraste</button>
     </nav>
 </header>
 <main id="principal" tabindex="-1">
@@ -523,16 +654,16 @@ html:has(dialog[open]) {overflow:hidden}
         <div class="container hero-inner">
             <p class="eyebrow hero-label">Prof. Ravell Lopes</p>
             <h1 id="hero-title">Tecnologia,<br><em>no seu ritmo.</em></h1>
-            <p class="hero-lede">Aprenda a usar o celular, explore a inteligência artificial ou resolva uma dificuldade técnica. Aulas e assessoria digital com mais de 20 anos de experiência em tecnologia.</p>
+            <p class="hero-lede">Aulas particulares de informática e inteligência artificial, suporte técnico e projetos digitais. Atendimento online ou presencial sob consulta.</p>
             <div class="hero-actions"><a class="button button-lilac" href="https://wa.me/5581984132629" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 11.9a8.5 8.5 0 0 1-12.7 7.4l-4.3 1.1 1.1-4.2A8.5 8.5 0 1 1 20.5 11.9Z"/><path d="M8.6 7.6c.2-.2.6-.2.8.1l1 2c.1.2.1.4-.1.6l-.7.7c.8 1.5 1.9 2.6 3.6 3.2l.7-1c.1-.2.4-.2.6-.1l1.9.9c.3.1.3.4.2.7-.3 1.3-1.3 1.8-2.4 1.6-3.3-.7-6.1-3.3-7.1-6.3-.3-1 .2-1.9 1.5-2.4Z" fill="currentColor" stroke="none"/></svg><span><span class="long-label">Falar pelo </span>WhatsApp</span></a>
-            <a class="button button-outlined" href="#servicos"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="6" height="6" rx="1.3"/><rect x="14.5" y="3.5" width="6" height="6" rx="1.3"/><rect x="3.5" y="14.5" width="6" height="6" rx="1.3"/><rect x="14.5" y="14.5" width="6" height="6" rx="1.3"/></svg>Ver serviços</a></div>
+            <a class="button button-outlined" href="#servicos"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="6" height="6" rx="1.3"/><rect x="14.5" y="3.5" width="6" height="6" rx="1.3"/><rect x="3.5" y="14.5" width="6" height="6" rx="1.3"/><rect x="14.5" y="14.5" width="6" height="6" rx="1.3"/></svg><span>Ver serviços<span class="long-label"> e preços</span></span></a></div>
         </div>
     </section>
 <div class="strip"><div class="container grid"><b>20+ anos em tecnologia</b><b>Aulas personalizadas</b><b>Suporte presencial e remoto</b><b>Programação e inteligência artificial</b></div></div>    <section id="servicos" class="services" aria-labelledby="services-heading" tabindex="-1"><div class="container">
         <div class="section-heading"><div><p class="eyebrow">Serviços</p><h2 id="services-heading">Como posso ajudar?</h2></div>
-        <p class="section-desc"><a href="#guia" class="purple">Qual serviço escolher? ↓</a></p>
+        <p class="section-desc"><a href="#guia" class="purple">Qual serviço escolher? ↓</a><a href="#valores" class="purple">Ver preços ↓</a></p>
         <button class="services-toggle" type="button" aria-controls="service-cards" aria-expanded="true" aria-label="Recolher serviços"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></button></div>
-<div class="service-grid" id="service-cards"><a class="service-card" data-service="inclusao" href="#inclusao" aria-haspopup="dialog"><div class="card-art"><img src="imagens/inclusao.webp" width="623" height="623" alt="" loading="lazy" decoding="async"></div><div class="card-copy"><h3>Inclusão Digital</h3><p>Enviar fotos, fazer chamadas e usar o e-mail com segurança.</p><span class="details-link">Ver detalhes <span>＋</span></span></div></a><a class="service-card" data-service="expansao" href="#expansao" aria-haspopup="dialog"><div class="card-art"><img src="imagens/aperfeicoamento.webp" width="623" height="623" alt="" loading="lazy" decoding="async"></div><div class="card-copy"><h3>Aperfeiçoamento Digital</h3><p>Organizar arquivos, preparar apresentações e criar planilhas.</p><span class="details-link">Ver detalhes <span>＋</span></span></div></a><a class="service-card" data-service="inteligencia" href="#inteligencia" aria-haspopup="dialog"><div class="card-art newpic"><img src="imagens/inteligencia-artificial.webp" alt="Cérebro de vidro com conexões luminosas sobre um processador" width="1774" height="887" loading="lazy" decoding="async"></div><div class="card-copy"><h3>Inteligência Artificial</h3><p>Resumir textos, revisar documentos e conferir respostas de assistentes digitais.</p><span class="details-link">Ver detalhes <span>＋</span></span></div></a><a class="service-card" data-service="suporte" href="#suporte" aria-haspopup="dialog"><div class="card-art"><img src="imagens/suporte.webp" width="623" height="623" alt="" loading="lazy" decoding="async"></div><div class="card-copy"><h3>Suporte Técnico</h3><p>Configurar o computador, conectar a impressora e resolver falhas no celular.</p><span class="details-link">Ver detalhes <span>＋</span></span></div></a><a class="service-card" data-service="assessoria" href="#assessoria" aria-haspopup="dialog"><div class="card-art"><img src="imagens/assessoria.webp" width="623" height="623" alt="" loading="lazy" decoding="async"></div><div class="card-copy"><h3>Assessoria Digital</h3><p>Separar documentos, organizar a agenda e concluir tarefas online com ajuda.</p><span class="details-link">Ver detalhes <span>＋</span></span></div></a><a class="service-card" href="#orcamento-digital"><div class="card-art newpic"><img src="imagens/projetos.webp" alt="Painel digital em um notebook e um celular" width="1774" height="887" loading="lazy" decoding="async"></div><div class="card-copy"><h3>Projetos Digitais</h3><p>Sites, sistemas e automações para facilitar sua rotina.</p><span class="details-link">Ver orçamento ↓</span></div></a></div></div></section><div id="service-details" class="detail-bank container"><article id="inclusao" class="detail-entry" data-title="Inclusão Digital">
+<div class="service-grid" id="service-cards"><a class="service-card" data-service="inclusao" href="#inclusao" aria-haspopup="dialog"><div class="card-art newpic"><img src="imagens/videochamada.webp" width="1774" height="887" alt="" loading="lazy" decoding="async"></div><div class="card-copy"><h3>Inclusão Digital</h3><p>Enviar fotos, fazer chamadas e usar o e-mail com segurança.</p><span class="details-link">Ver detalhes <span>＋</span></span></div></a><a class="service-card" data-service="expansao" href="#expansao" aria-haspopup="dialog"><div class="card-art newpic"><img src="imagens/planilhas.webp" width="1774" height="887" alt="" loading="lazy" decoding="async"></div><div class="card-copy"><h3>Aperfeiçoamento Digital</h3><p>Organizar arquivos, preparar apresentações e criar planilhas.</p><span class="details-link">Ver detalhes <span>＋</span></span></div></a><a class="service-card" data-service="inteligencia" href="#inteligencia" aria-haspopup="dialog"><div class="card-art newpic"><img src="imagens/inteligencia-artificial.webp" alt="Cérebro de vidro com conexões luminosas sobre um processador" width="1774" height="887" loading="lazy" decoding="async"></div><div class="card-copy"><h3>Inteligência Artificial</h3><p>Resumir textos, revisar documentos e conferir respostas de assistentes digitais.</p><span class="details-link">Ver detalhes <span>＋</span></span></div></a><a class="service-card" data-service="suporte" href="#suporte" aria-haspopup="dialog"><div class="card-art"><img src="imagens/suporte.webp" width="623" height="623" alt="" loading="lazy" decoding="async"></div><div class="card-copy"><h3>Suporte Técnico</h3><p>Configurar o computador, conectar a impressora e resolver falhas no celular.</p><span class="details-link">Ver detalhes <span>＋</span></span></div></a><a class="service-card" data-service="assessoria" href="#assessoria" aria-haspopup="dialog"><div class="card-art"><img src="imagens/assessoria.webp" width="623" height="623" alt="" loading="lazy" decoding="async"></div><div class="card-copy"><h3>Assessoria Digital</h3><p>Separar documentos, organizar a agenda e concluir tarefas online com ajuda.</p><span class="details-link">Ver detalhes <span>＋</span></span></div></a><a class="service-card" href="#orcamento-digital"><div class="card-art newpic"><img src="imagens/projetos.webp" alt="Painel digital em um notebook e um celular" width="1774" height="887" loading="lazy" decoding="async"></div><div class="card-copy"><h3>Projetos Digitais</h3><p>Sites, sistemas e automações, como uma página para receber pedidos.</p><span class="details-link">Ver preço inicial e pedir orçamento ↓</span></div></a></div></div></section><div id="service-details" class="detail-bank container"><article id="inclusao" class="detail-entry" data-title="Inclusão Digital">
             <div class="detail-art"></div>
             <div class="detail-copy"><h2 class="detail-title">Inclusão Digital</h2>
             <p>Essa proposta foi pensada para quem deseja construir uma base sólida em informática e tecnologia, mesmo começando do zero. O foco está em ensinar com paciência, clareza e exemplos práticos que façam sentido na rotina do aluno.</p><p>Mais do que aprender a usar ferramentas, o objetivo é desenvolver confiança para navegar no mundo digital com autonomia e segurança.</p>
@@ -542,7 +673,7 @@ html:has(dialog[open]) {overflow:hidden}
             <div class="detail-copy"><h2 class="detail-title">Aperfeiçoamento Digital</h2>
             <p>Ideal para quem já domina o básico e deseja aprofundar seus conhecimentos em tecnologia de forma mais estratégica. Aqui, o aluno amplia sua visão, melhora sua produtividade e aprende a utilizar recursos mais avançados no dia a dia.</p><p>É uma proposta voltada para crescimento, atualização e domínio mais completo das ferramentas digitais.</p>
             <ul><li><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4 10-10"/></svg><span>Exploração de recursos e plataformas mais avançadas</span></li><li><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4 10-10"/></svg><span>Mais eficiência no estudo, no trabalho e na organização pessoal</span></li><li><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4 10-10"/></svg><span>Desenvolvimento contínuo para acompanhar a evolução tecnológica</span></li></ul>
-<a class="button button-purple" target="_blank" rel="noopener noreferrer" href="https://wa.me/5581984132629?text=Ol%C3%A1%2C%20Prof.%20Ravell%21%20Gostaria%20de%20saber%20mais%20sobre%20Aperfei%C3%A7oamento%20Digital.">Conversar sobre o serviço ↗</a></div></article><article class="detail-entry" id="inteligencia"><div class="detail-art"></div><div class="detail-copy"><h2 class="detail-title">Inteligência Artificial</h2><p>Traga uma tarefa de estudo ou trabalho. Vamos escrever instruções claras, avaliar as respostas e proteger informações pessoais. Também ofereço workshops para equipes.</p><p>Resumir textos, revisar documentos e conferir respostas de assistentes digitais.</p><a class="button button-purple" target="_blank" rel="noopener noreferrer" href="https://wa.me/5581984132629?text=Ol%C3%A1%2C%20Prof.%20Ravell%21%20Gostaria%20de%20saber%20mais%20sobre%20Intelig%C3%AAncia%20Artificial.">Conversar sobre o serviço ↗</a></div></article><article id="suporte" class="detail-entry" data-title="Suporte Técnico">
+<a class="button button-purple" target="_blank" rel="noopener noreferrer" href="https://wa.me/5581984132629?text=Ol%C3%A1%2C%20Prof.%20Ravell%21%20Gostaria%20de%20saber%20mais%20sobre%20Aperfei%C3%A7oamento%20Digital.">Conversar sobre o serviço ↗</a></div></article><article class="detail-entry" id="inteligencia"><div class="detail-art"></div><div class="detail-copy"><h2 class="detail-title">Inteligência Artificial</h2><p>Traga uma tarefa de estudo ou trabalho. Vamos escrever instruções claras, avaliar as respostas e proteger informações pessoais. Você pode agendar uma aula individual ou consultar uma oficina para sua equipe.</p><p>Resumir textos, revisar documentos e conferir respostas de assistentes digitais.</p><div class="lesson-actions"><a class="button button-purple" href="https://wa.me/5581984132629?text=Ol%C3%A1%2C%20Prof.%20Ravell%21%20Gostaria%20de%20uma%20aula%20individual%20de%20intelig%C3%AAncia%20artificial.%20Podemos%20combinar%20o%20hor%C3%A1rio%20e%20o%20valor%3F" target="_blank" rel="noopener noreferrer">Quero uma aula individual ↗</a><a class="button button-outlined" href="https://wa.me/5581984132629?text=Ol%C3%A1%2C%20Prof.%20Ravell%21%20Quero%20organizar%20uma%20oficina%20de%20intelig%C3%AAncia%20artificial%20para%20um%20grupo.%20Podemos%20combinar%20o%20tema%2C%20a%20data%20e%20o%20valor%3F" target="_blank" rel="noopener noreferrer">Oficina para minha equipe ↗</a></div></div></article><article id="suporte" class="detail-entry" data-title="Suporte Técnico">
             <div class="detail-art"></div>
             <div class="detail-copy"><h2 class="detail-title">Suporte Técnico</h2>
             <p>Quando surgem problemas em computadores, smartphones, tablets ou outros dispositivos, conte comigo para oferecer o suporte necessário para restaurar o funcionamento e reduzir transtornos.</p><p>O atendimento é voltado para resolver com agilidade, explicar de forma acessível e orientar o aluno para evitar novas dificuldades.</p>
@@ -552,16 +683,60 @@ html:has(dialog[open]) {overflow:hidden}
             <div class="detail-copy"><h2 class="detail-title">Assessoria Digital</h2>
             <p>Conte comigo para otimizar seu tempo e tenha ajuda especializada para resolver tarefas digitais com mais rapidez e eficiência.</p><p>O professor atua de forma estratégica para apoiar demandas específicas, destravar processos e tornar sua rotina mais leve e produtiva.</p>
             <ul><li><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4 10-10"/></svg><span>Apoio em atividades e demandas tecnológicas do cotidiano</span></li><li><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4 10-10"/></svg><span>Mais praticidade para organizar, executar e finalizar tarefas</span></li><li><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4 10-10"/></svg><span>Atendimento personalizado conforme a necessidade do aluno</span></li></ul>
-<a class="button button-purple" target="_blank" rel="noopener noreferrer" href="https://wa.me/5581984132629?text=Ol%C3%A1%2C%20Prof.%20Ravell%21%20Gostaria%20de%20saber%20mais%20sobre%20Assessoria%20Digital.">Conversar sobre o serviço ↗</a></div></article></div><section class="block deep" id="oficina"><div class="container"><p class="eyebrow">Inteligência artificial</p><h2>Da pergunta à <em>prática.</em></h2><div class="split"><div><p>Imagine transformar anotações de uma reunião em uma lista de tarefas. Na aula, você aprende a pedir um formato útil, comparar o resultado com o original e identificar o que ficou de fora.</p><a class="button button-purple" target="_blank" rel="noopener noreferrer" href="https://wa.me/5581984132629?text=Ol%C3%A1%2C%20Prof.%20Ravell%21%20Quero%20organizar%20uma%20oficina%20de%20intelig%C3%AAncia%20artificial%20para%20um%20grupo.">Consultar workshop ↗</a></div><div class="sample"><b>Experimente este comando</b><p id="prompt">Organize as anotações abaixo em uma tabela com tarefa, responsável e prazo. Quando faltar um dado, escreva “a confirmar”. Ao final, liste as dúvidas que preciso esclarecer.</p><button id="copy">Copiar comando</button></div></div></div></section><section class="block " id="metodo"><div class="container"><p class="eyebrow">Como funciona</p><h2>Seu primeiro <em>encontro.</em></h2><div class="grid steps"><div><em>01</em><h3>Conversa</h3><p>Conte o que deseja fazer.</p></div><div><em>02</em><h3>Diagnóstico</h3><p>Identificamos o que já sabe e onde precisa de ajuda.</p></div><div><em>03</em><h3>Planejamento</h3><p>Combinamos formato, horário e valor.</p></div><div><em>04</em><h3>Prática</h3><p>Você pratica com uma tarefa da sua rotina.</p></div></div></div></section><section class="block tint" id="guia"><div class="container"><p class="eyebrow">Orientação gratuita</p><h2>Qual serviço <em>escolher?</em></h2><form id="quiz"><div class="grid"><label>Objetivo<select required name="q0"><option value="">Escolha</option><option>Aprender o básico</option><option>Melhorar planilhas e documentos</option><option>Resolver uma falha técnica</option><option>Ter ajuda com tarefas digitais</option><option>Usar inteligência artificial</option><option>Capacitar uma equipe</option></select></label><label>Nível<select required name="q1"><option value="">Escolha</option><option>Começando do zero</option><option>Básico</option><option>Intermediário</option><option>Avançado</option></select></label><label>Dispositivo<select required name="q2"><option value="">Escolha</option><option>Celular</option><option>Computador</option><option>Tablet</option><option>Vários dispositivos</option></select></label><label>Preferência<select required name="q3"><option value="">Escolha</option><option>Remoto</option><option>Presencial</option><option>A combinar</option></select></label><label>Frequência<select required name="q4"><option value="">Escolha</option><option>Uma vez</option><option>Mensal</option><option>Duas vezes por mês</option><option>Até quatro vezes por mês</option></select></label></div><button class="button button-purple">Ver recomendação</button><div id="result" aria-live="polite"></div></form></div></section><section class="block " id="valores"><div class="container"><p class="eyebrow">Investimento</p><h2>Planos e <em>valores.</em></h2><h3 class="sub">Planos mensais</h3><div class="grid three"><article class="plan "><h3>Essencial</h3><strong>R$&nbsp;250 a R$&nbsp;300</strong><p>Um encontro de até 2 horas por mês, com suporte limitado a orientações pontuais.</p><a class="button button-purple" target="_blank" rel="noopener noreferrer" href="https://wa.me/5581984132629?text=Ol%C3%A1%2C%20Prof.%20Ravell%21%20Tenho%20interesse%20em%20Essencial.%20Podemos%20combinar%20um%20hor%C3%A1rio%20e%20confirmar%20o%20valor%3F">Consultar disponibilidade ↗</a></article><article class="plan chosen"><h3>Acompanhamento</h3><strong>R$&nbsp;350 a R$&nbsp;450</strong><p>Dois encontros por mês, de até 2 horas cada, com plano de estudos e atividades.</p><a class="button button-purple" target="_blank" rel="noopener noreferrer" href="https://wa.me/5581984132629?text=Ol%C3%A1%2C%20Prof.%20Ravell%21%20Tenho%20interesse%20em%20Acompanhamento.%20Podemos%20combinar%20um%20hor%C3%A1rio%20e%20confirmar%20o%20valor%3F">Consultar disponibilidade ↗</a></article><article class="plan "><h3>Premium</h3><strong>R$&nbsp;500 a R$&nbsp;700</strong><p>Até quatro encontros por mês, com suporte prioritário e organização de tarefas. Pode incluir inteligência artificial e trabalho com documentos.</p><a class="button button-purple" target="_blank" rel="noopener noreferrer" href="https://wa.me/5581984132629?text=Ol%C3%A1%2C%20Prof.%20Ravell%21%20Tenho%20interesse%20em%20Premium.%20Podemos%20combinar%20um%20hor%C3%A1rio%20e%20confirmar%20o%20valor%3F">Consultar disponibilidade ↗</a></article></div><h3 class="sub">Serviços sob demanda</h3><div class="grid three"><article class="plan "><h3>Avulso técnico</h3><strong>R$&nbsp;180 a R$&nbsp;300</strong><p>Atendimento presencial ou remoto de até 2 horas para resolver uma dificuldade no celular, notebook, conta, impressora ou plataforma.</p><a class="button button-purple" target="_blank" rel="noopener noreferrer" href="https://wa.me/5581984132629?text=Ol%C3%A1%2C%20Prof.%20Ravell%21%20Tenho%20interesse%20em%20Avulso%20t%C3%A9cnico.%20Podemos%20combinar%20um%20hor%C3%A1rio%20e%20confirmar%20o%20valor%3F">Consultar disponibilidade ↗</a></article><article class="plan" id="orcamento-digital"><h3>Projetos Digitais</h3><strong>A partir de R$&nbsp;600</strong><p>Criação de site, sistema, painel, automação, relatório ou material personalizado, com escopo definido e entrega documentada.</p><a class="button button-purple" target="_blank" rel="noopener noreferrer" href="https://wa.me/5581984132629?text=Ol%C3%A1%2C%20Prof.%20Ravell%21%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20um%20projeto%20digital.">Pedir orçamento ↗</a></article><article class="plan "><h3>Workshop de inteligência artificial</h3><strong>Sob orçamento</strong><p>Aula prática com material de apoio para pequenos grupos, escolas, empresas ou comunidades.</p><a class="button button-purple" target="_blank" rel="noopener noreferrer" href="https://wa.me/5581984132629?text=Ol%C3%A1%2C%20Prof.%20Ravell%21%20Tenho%20interesse%20em%20Workshop%20de%20intelig%C3%AAncia%20artificial.%20Podemos%20combinar%20um%20hor%C3%A1rio%20e%20confirmar%20o%20valor%3F">Consultar disponibilidade ↗</a></article></div>            <p class="pricing-note">Valores de referência de junho de 2026. O orçamento final considera o trabalho solicitado, a disponibilidade de agenda e eventuais deslocamentos.</p><details><summary>Comparar os três planos mensais</summary>                <table class="price-table">
-                    <caption>Planos mensais</caption>
-                    <thead><tr><th scope="col">Plano e acompanhamento</th><th scope="col">Mensalidade</th></tr></thead>
-                    <tbody>
-                        <tr><th scope="row">Essencial<span>Um encontro de até 2 horas por mês, com suporte limitado a orientações pontuais.</span></th><td>R$&nbsp;250 a R$&nbsp;300</td></tr>
-                        <tr><th scope="row">Acompanhamento<span>Dois encontros por mês, de até 2 horas cada, com plano de estudos e atividades.</span></th><td>R$&nbsp;350 a R$&nbsp;450</td></tr>
-                        <tr><th scope="row">Premium<span>Até quatro encontros por mês, com suporte prioritário e organização de tarefas. Pode incluir inteligência artificial e trabalho com documentos.</span></th><td>R$&nbsp;500 a R$&nbsp;700</td></tr>
-                    </tbody>
-                </table>
-</details></div></section>    <section id="sobre" class="about" aria-labelledby="about-title" tabindex="-1"><div class="container about-layout">
+<a class="button button-purple" target="_blank" rel="noopener noreferrer" href="https://wa.me/5581984132629?text=Ol%C3%A1%2C%20Prof.%20Ravell%21%20Gostaria%20de%20saber%20mais%20sobre%20Assessoria%20Digital.">Conversar sobre o serviço ↗</a></div></article></div><section class="block deep" id="oficina"><div class="container"><p class="eyebrow">Inteligência artificial</p><h2>Da pergunta à <em>prática.</em></h2><div class="split"><div><p>Imagine transformar anotações de uma reunião em uma lista de tarefas. Na aula, você aprende a pedir um formato útil, comparar o resultado com o original e identificar o que ficou de fora.</p><div class="lesson-actions"><a class="button button-purple" href="https://wa.me/5581984132629?text=Ol%C3%A1%2C%20Prof.%20Ravell%21%20Gostaria%20de%20uma%20aula%20individual%20de%20intelig%C3%AAncia%20artificial.%20Podemos%20combinar%20o%20hor%C3%A1rio%20e%20o%20valor%3F" target="_blank" rel="noopener noreferrer">Quero uma aula individual ↗</a><a class="button button-outlined" href="https://wa.me/5581984132629?text=Ol%C3%A1%2C%20Prof.%20Ravell%21%20Quero%20organizar%20uma%20oficina%20de%20intelig%C3%AAncia%20artificial%20para%20um%20grupo.%20Podemos%20combinar%20o%20tema%2C%20a%20data%20e%20o%20valor%3F" target="_blank" rel="noopener noreferrer">Oficina para minha equipe ↗</a></div></div><div class="sample"><b>Experimente este comando</b><p id="prompt">Organize as anotações abaixo em uma tabela com tarefa, responsável e prazo. Quando faltar um dado, escreva “a confirmar”. Ao final, liste as dúvidas que preciso esclarecer.</p><button id="copy">Copiar comando</button></div></div></div></section><section class="block " id="metodo"><div class="container"><p class="eyebrow">Como funciona</p><h2>Seu primeiro <em>encontro.</em></h2><div class="grid steps"><div><em>01</em><h3>Conversa</h3><p>Conte o que deseja fazer.</p></div><div><em>02</em><h3>Diagnóstico</h3><p>Identificamos o que já sabe e onde precisa de ajuda.</p></div><div><em>03</em><h3>Planejamento</h3><p>Combinamos formato, horário e valor.</p></div><div><em>04</em><h3>Prática</h3><p>Você pratica com uma tarefa da sua rotina.</p></div></div></div></section><section class="block tint" id="guia"><div class="container"><p class="eyebrow">Orientação gratuita</p><h2>Qual serviço <em>escolher?</em></h2><form id="quiz">
+  <div class="grid">
+    <label>Objetivo<select required name="q0">
+      <option value="">Escolha</option><option value="basico">Aprender o básico</option>
+      <option value="documentos">Melhorar planilhas e documentos</option>
+      <option value="tecnico">Resolver uma falha técnica</option>
+      <option value="ajuda">Ter ajuda com tarefas digitais</option>
+      <option value="ia">Usar inteligência artificial</option>
+      <option value="equipe">Capacitar uma equipe</option>
+      <option value="projeto">Criar um projeto digital</option>
+    </select></label>
+    <label hidden>Tema da oficina<select required disabled name="tema">
+      <option value="">Escolha</option><option>Inteligência artificial</option>
+      <option>Informática básica</option><option>Planilhas e documentos</option>
+      <option>Outro tema a combinar</option>
+    </select></label>
+    <label hidden>Tipo de projeto<select required disabled name="tipo">
+      <option value="">Escolha</option><option>Site</option><option>Sistema</option>
+      <option>Painel ou relatório</option><option>Automação</option><option>Outro projeto</option>
+    </select></label>
+    <label>Nível<select required name="q1"><option value="">Escolha</option><option>Começando do zero</option><option>Básico</option><option>Intermediário</option><option>Avançado</option></select></label>
+    <label>Dispositivo<select required name="q2"><option value="">Escolha</option><option>Celular</option><option>Computador</option><option>Tablet</option><option>Vários dispositivos</option></select></label>
+    <label>Preferência<select required name="q3"><option value="">Escolha</option><option>Remoto</option><option>Presencial</option><option>A combinar</option></select></label>
+    <label>Frequência<select required name="q4"><option value="">Escolha</option><option value="unico">Uma vez</option><option value="essencial">Uma vez por mês</option><option value="acompanhamento">Duas vezes por mês</option><option value="premium">Até quatro vezes por mês</option></select></label>
+  </div>
+  <button class="button button-purple" type="submit">Ver recomendação</button>
+  <div id="result" aria-live="polite" aria-atomic="true" tabindex="-1"></div>
+</form></div></section><section class="block " id="valores"><div class="container"><p class="eyebrow">Investimento</p><h2>Planos e <em>valores.</em></h2><details id="comparar">
+  <summary>Comparar os três planos mensais</summary>
+  <table class="comparison">
+    <caption>O que cada plano inclui</caption>
+    <thead><tr><th scope="col">Plano</th><th scope="col">Mensalidade</th><th scope="col">Encontros por mês</th><th scope="col">Duração por encontro</th><th scope="col">Acompanhamento incluído</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Essencial</th><td data-label="Mensalidade">R$&nbsp;250 a R$&nbsp;300</td><td data-label="Encontros por mês">1</td><td data-label="Duração por encontro">Até 2 horas</td><td data-label="Acompanhamento incluído">Orientações pontuais</td></tr>
+      <tr><th scope="row">Acompanhamento</th><td data-label="Mensalidade">R$&nbsp;350 a R$&nbsp;450</td><td data-label="Encontros por mês">2</td><td data-label="Duração por encontro">Até 2 horas</td><td data-label="Acompanhamento incluído">Plano de estudos e atividades</td></tr>
+      <tr><th scope="row">Premium</th><td data-label="Mensalidade">R$&nbsp;500 a R$&nbsp;700</td><td data-label="Encontros por mês">Até 4</td><td data-label="Duração por encontro">A combinar na proposta</td><td data-label="Acompanhamento incluído">Suporte prioritário e organização de tarefas</td></tr>
+    </tbody>
+  </table>
+</details>
+<h3 class="sub">Planos mensais</h3>
+<div class="grid three">
+<article class="plan" id="essencial"><h3>Essencial</h3><strong>R$&nbsp;250 a R$&nbsp;300</strong><p>Um encontro por mês de até 2 horas, com suporte para orientações pontuais.</p><a class="button button-purple" href="https://wa.me/5581984132629?text=Ol%C3%A1%2C%20Prof.%20Ravell%21%20Tenho%20interesse%20no%20plano%20Essencial.%20Podemos%20confirmar%20o%20valor%20e%20o%20hor%C3%A1rio%3F" target="_blank" rel="noopener noreferrer">Consultar disponibilidade ↗</a></article>
+<article class="plan chosen" id="acompanhamento"><h3>Acompanhamento</h3><strong>R$&nbsp;350 a R$&nbsp;450</strong><p>Dois encontros por mês de até 2 horas cada, com plano de estudos e atividades.</p><a class="button button-purple" href="https://wa.me/5581984132629?text=Ol%C3%A1%2C%20Prof.%20Ravell%21%20Tenho%20interesse%20no%20plano%20Acompanhamento.%20Podemos%20confirmar%20o%20valor%20e%20o%20hor%C3%A1rio%3F" target="_blank" rel="noopener noreferrer">Consultar disponibilidade ↗</a></article>
+<article class="plan" id="premium"><h3>Premium</h3><strong>R$&nbsp;500 a R$&nbsp;700</strong><p>Até quatro encontros por mês, com duração a combinar na proposta. Inclui suporte prioritário e organização de tarefas. Pode incluir inteligência artificial e trabalho com documentos.</p><a class="button button-purple" href="https://wa.me/5581984132629?text=Ol%C3%A1%2C%20Prof.%20Ravell%21%20Tenho%20interesse%20no%20plano%20Premium.%20Podemos%20confirmar%20o%20valor%20e%20o%20hor%C3%A1rio%3F" target="_blank" rel="noopener noreferrer">Consultar disponibilidade ↗</a></article>
+</div>
+<h3 class="sub">Serviços sob demanda</h3>
+<div class="grid on-demand">
+<article class="plan" id="aula-avulsa"><h3>Aula individual avulsa</h3><strong>Sob consulta</strong><p>Uma aula para aprender uma tarefa específica. Confirme disponibilidade, duração e valor com o professor.</p><a class="button button-purple" href="https://wa.me/5581984132629?text=Ol%C3%A1%2C%20Prof.%20Ravell%21%20Quero%20uma%20aula%20individual%20avulsa.%20Podemos%20confirmar%20a%20dura%C3%A7%C3%A3o%2C%20o%20hor%C3%A1rio%20e%20o%20valor%3F" target="_blank" rel="noopener noreferrer">Consultar aula avulsa ↗</a></article>
+<article class="plan" id="avulso-tecnico"><h3>Avulso técnico</h3><strong>R$&nbsp;180 a R$&nbsp;300</strong><p>Atendimento presencial ou remoto de até 2 horas para resolver uma dificuldade no celular, notebook, conta, impressora ou plataforma.</p><a class="button button-purple" href="https://wa.me/5581984132629?text=Ol%C3%A1%2C%20Prof.%20Ravell%21%20Tenho%20interesse%20em%20um%20atendimento%20t%C3%A9cnico%20avulso.%20Podemos%20confirmar%20o%20hor%C3%A1rio%20e%20o%20valor%3F" target="_blank" rel="noopener noreferrer">Consultar suporte ↗</a></article>
+<article class="plan" id="orcamento-digital"><h3>Projetos Digitais</h3><strong>A partir de R$&nbsp;600</strong><p>Site, sistema, painel, automação, relatório ou material personalizado. Definimos as funcionalidades e o prazo antes da entrega documentada.</p><a class="button button-purple" href="https://wa.me/5581984132629?text=Ol%C3%A1%2C%20Prof.%20Ravell%21%20Quero%20solicitar%20um%20or%C3%A7amento%20para%20um%20projeto%20digital.%20Podemos%20conversar%20sobre%20os%20requisitos%20e%20o%20prazo%3F" target="_blank" rel="noopener noreferrer">Pedir orçamento ↗</a></article>
+<article class="plan" id="oficina-grupo"><h3>Oficina para equipes</h3><strong>Sob orçamento</strong><p>Aula prática para grupos, escolas e empresas. Informe o tema, o tamanho do grupo e a data desejada. A oficina de inteligência artificial inclui material de apoio.</p><a class="button button-purple" href="https://wa.me/5581984132629?text=Ol%C3%A1%2C%20Prof.%20Ravell%21%20Gostaria%20de%20combinar%20o%20tema%2C%20a%20data%20e%20o%20or%C3%A7amento%20de%20uma%20oficina%20para%20a%20minha%20equipe." target="_blank" rel="noopener noreferrer">Consultar oficina ↗</a></article>
+</div>
+<p class="pricing-note">Os valores são de referência e dependem do serviço e da disponibilidade de agenda. Para atendimento presencial, informe seu bairro para confirmar a área atendida e eventuais custos de deslocamento.</p>
+</div></section>    <section id="sobre" class="about" aria-labelledby="about-title" tabindex="-1"><div class="container about-layout">
         <div class="about-heading"><p class="eyebrow">Sobre o professor</p><h2 id="about-title">Prazer, sou o <em>Prof. Ravell.</em></h2></div>
         <div class="portrait-wrap"><img src="imagens/sobre-ravell.webp" alt="Prof. Ravell Lopes sentado, com o tronco ligeiramente de lado, olhando para a câmera e usando uma jaqueta azul-escura." width="960" height="1200" loading="lazy" decoding="async" class="portrait"></div>
         <div class="about-copy">
@@ -569,7 +744,7 @@ html:has(dialog[open]) {overflow:hidden}
         <p>Minha metodologia é prática e individualizada. Nas aulas, o ponto de partida é o que você quer fazer. Podemos começar pelo primeiro e-mail, explorar uma ferramenta de trabalho ou resolver uma dificuldade no seu dispositivo. Você aprende praticando, no seu ritmo.</p>
         <a class="about-link" href="https://www.linkedin.com/in/ravell-souza-lopes-573968287" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2.3"/><path d="M7.3 10.4v6.5M11 16.9v-6.5m0 3c.4-3.9 5.4-4.1 5.4-.2v3.7"/><circle cx="7.3" cy="7.6" r="1" fill="currentColor" stroke="none"/></svg>Meu perfil no LinkedIn</a></div>
     </div></section>
-<section hidden id="depoimentos" class="block"><div class="container"><h2>Experiências de alunos</h2><div id="relatos"></div></div></section><section class="block deep" id="materiais"><div class="container"><p class="eyebrow">Materiais de estudo</p><h2>Guias <em>gratuitos.</em></h2><details><summary>Guia rápido · Organizar arquivos</summary><p>Crie uma pasta chamada Estudos. Dentro dela, crie uma pasta para cada assunto. Mova um arquivo de teste, renomeie com data e tema e tente localizá-lo pela busca.</p></details><details><summary>Guia rápido · Revisar uma resposta</summary><p>Use um texto público curto. Peça um resumo em três frases. Volte ao texto e marque o trecho que sustenta cada frase. Revise nomes, números e datas antes de compartilhar.</p></details></div></section><section class="block " id="duvidas"><div class="container"><p class="eyebrow">Perguntas frequentes</p><h2>Antes de <em>começar.</em></h2><details><summary>Preciso saber informática?</summary><p>Você pode começar do zero, desde ligar o aparelho até enviar seu primeiro e-mail.</p></details><details><summary>As aulas são individuais?</summary><p>As aulas particulares seguem seus objetivos. Para grupos, consulte as oficinas.</p></details><details><summary>Posso começar na terceira idade?</summary><p>Sim. Podemos repetir cada etapa e trabalhar com tarefas que você usa no dia a dia.</p></details><details><summary>Posso usar meu celular?</summary><p>Sim. Diga qual é o aparelho e o que deseja aprender.</p></details><details><summary>Você atende em casa?</summary><p>O suporte pode ser presencial. Informe seu bairro para consultar disponibilidade e deslocamento.</p></details><details><summary>O atendimento pode ser online?</summary><p>Há suporte remoto. Para aulas, confirme a modalidade ao agendar.</p></details><details><summary>Quanto dura cada encontro?</summary><p>No Essencial e no Acompanhamento, até duas horas. No Premium, confirme a duração na proposta.</p></details><details><summary>Posso contratar uma única aula?</summary><p>Consulte a possibilidade e o valor. O atendimento técnico avulso tem tabela própria.</p></details><details><summary>Você ensina inteligência artificial?</summary><p>Sim, inclusive para revisar textos, organizar informações e preparar apresentações.</p></details><details><summary>Preciso pagar por aplicativos?</summary><p>Depende da atividade. Informe se você prefere trabalhar apenas com opções gratuitas.</p></details><details><summary>Existe suporte entre as aulas?</summary><p>O Essencial inclui orientações pontuais e o Premium oferece prioridade. Combine os horários antes da contratação.</p></details><details><summary>Quais são as formas de pagamento?</summary><p>Confirme as opções e o vencimento ao pedir a proposta.</p></details><details><summary>Como reagendar?</summary><p>Entre em contato pelo WhatsApp para verificar horários e condições.</p></details><details><summary>Você atende equipes e escolas?</summary><p>Sim. Para solicitar um workshop, informe o tema, o tamanho do grupo e a data desejada.</p></details><details><summary>Como entro na Área do Aluno?</summary><p>Use o botão Área do Aluno no topo da página. Se precisar de ajuda, fale com o professor sem enviar senhas.</p></details></div></section>    <section class="contact" id="contato" aria-labelledby="contact-title" tabindex="-1"><div class="container contact-row">
+<section hidden id="depoimentos" class="block"><div class="container"><h2>Experiências de alunos</h2><div id="relatos"></div></div></section><section class="block deep" id="materiais"><div class="container"><p class="eyebrow">Materiais de estudo</p><h2>Guias <em>gratuitos.</em></h2><details><summary>Guia rápido · Organizar arquivos</summary><p>Crie uma pasta chamada Estudos. Dentro dela, crie uma pasta para cada assunto. Mova um arquivo de teste, renomeie com data e tema e tente localizá-lo pela busca.</p></details><details><summary>Guia rápido · Revisar uma resposta</summary><p>Use um texto público curto. Peça um resumo em três frases. Volte ao texto e marque o trecho que sustenta cada frase. Revise nomes, números e datas antes de compartilhar.</p></details></div></section><section class="block " id="duvidas"><div class="container"><p class="eyebrow">Perguntas frequentes</p><h2>Antes de <em>começar.</em></h2><details><summary>Preciso saber informática?</summary><p>Você pode começar do zero, desde ligar o aparelho até enviar seu primeiro e-mail.</p></details><details><summary>As aulas são individuais?</summary><p>As aulas particulares seguem seus objetivos. Para grupos, consulte as oficinas.</p></details><details><summary>Posso começar na terceira idade?</summary><p>Sim. Podemos repetir cada etapa e trabalhar com tarefas que você usa no dia a dia.</p></details><details><summary>Posso usar meu celular?</summary><p>Sim. Diga qual é o aparelho e o que deseja aprender.</p></details><details><summary>Você atende em casa?</summary><p>O suporte pode ser presencial. Informe seu bairro para confirmar disponibilidade e eventuais custos de deslocamento.</p></details><details><summary>O atendimento pode ser online?</summary><p>Há suporte remoto. Para aulas, confirme a modalidade ao agendar.</p></details><details><summary>Quanto dura cada encontro?</summary><p>No Essencial e no Acompanhamento, até duas horas. No Premium, confirme a duração na proposta.</p></details><details><summary>Posso contratar uma única aula?</summary><p>A aula individual avulsa tem valor e duração sob consulta. Para resolver uma falha técnica, o atendimento avulso custa de R$&nbsp;180 a R$&nbsp;300 e dura até 2 horas.</p></details><details><summary>Você ensina inteligência artificial?</summary><p>Sim, inclusive para revisar textos, organizar informações e preparar apresentações.</p></details><details><summary>Preciso pagar por aplicativos?</summary><p>Depende da atividade. Informe se você prefere trabalhar apenas com opções gratuitas.</p></details><details><summary>Existe suporte entre as aulas?</summary><p>O Essencial inclui orientações pontuais e o Premium oferece prioridade. Combine os horários antes da contratação.</p></details><details><summary>Quais são as formas de pagamento?</summary><p>Confirme as opções e o vencimento ao pedir a proposta.</p></details><details><summary>Como reagendar?</summary><p>Entre em contato pelo WhatsApp para verificar horários e condições.</p></details><details><summary>Você atende equipes e escolas?</summary><p>Sim. Para solicitar um workshop, informe o tema, o tamanho do grupo e a data desejada.</p></details><details><summary>Como entro na Área do Aluno?</summary><p>Use o botão Área do Aluno no topo da página. Se precisar de ajuda, fale com o professor sem enviar senhas.</p></details></div></section>    <section class="contact" id="contato" aria-labelledby="contact-title" tabindex="-1"><div class="container contact-row">
         <div><p class="eyebrow">Contato</p><h2 id="contact-title">Vamos <em>conversar?</em></h2>
         <p>Me conte o que você quer aprender ou que dificuldade precisa resolver.</p></div>
         <div class="contact-actions"><a class="button button-lilac" href="https://wa.me/5581984132629" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 11.9a8.5 8.5 0 0 1-12.7 7.4l-4.3 1.1 1.1-4.2A8.5 8.5 0 1 1 20.5 11.9Z"/><path d="M8.6 7.6c.2-.2.6-.2.8.1l1 2c.1.2.1.4-.1.6l-.7.7c.8 1.5 1.9 2.6 3.6 3.2l.7-1c.1-.2.4-.2.6-.1l1.9.9c.3.1.3.4.2.7-.3 1.3-1.3 1.8-2.4 1.6-3.3-.7-6.1-3.3-7.1-6.3-.3-1 .2-1.9 1.5-2.4Z" fill="currentColor" stroke="none"/></svg>Conversar pelo WhatsApp</a>
@@ -579,7 +754,7 @@ html:has(dialog[open]) {overflow:hidden}
 <footer class="footer"><div class="container footer-row"><a class="brand" href="#inicio" aria-label="Prof. Ravell — início"><svg aria-hidden="true" focusable="false" class="icon brand-mark" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 27V5h13.7c5 0 8.6 3.2 8.6 7.7 0 4-2.6 6.7-6.5 7.5l7 6.8h-8.2L9.3 16.2h9.2c1.9 0 3.2-1.1 3.2-2.9 0-1.7-1.3-2.9-3.2-2.9h-7.8V27z" fill="currentColor" stroke="none"/><path d="M2.2 30.6 8.7 24v6.6z" fill="currentColor" stroke="none"/></svg><span>Prof. Ravell<span class="brand-period">.</span></span></a><p>© <span id="year">2026</span> Ravell Lopes</p></div></footer>
 <dialog class="modal" id="service-modal" aria-labelledby="dialog-title"><div class="modal-controls"><button class="close-modal" type="button" aria-label="Fechar detalhes"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m6 6 12 12M6 18 18 6"/></svg></button></div><div id="modal-content"></div></dialog>
 <dialog class="modal reading" id="reading" aria-labelledby="reading-title"><form method="dialog"><h2 id="reading-title">Preferências de leitura</h2><label>Tamanho do texto<select id="scale"><option value="100">Normal</option><option value="115">Grande</option><option value="130">Extra grande</option></select></label><label><input type="checkbox" id="dark"> Tema escuro</label><label><input type="checkbox" id="contrast"> Alto contraste</label><label><input type="checkbox" id="simple"> Leitura simplificada</label><label><input type="checkbox" id="still"> Reduzir movimento</label><button class="button button-purple">Concluir</button></form></dialog>
-<div id="dock" role="navigation" aria-label="Acesso rápido" hidden><a href="https://wa.me/5581984132629" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a><a href="https://rstech-plataforma.infinityfree.me/login">Área do Aluno</a></div><script type="text/plain" id="font-licenses">
+<div id="dock" role="navigation" aria-label="Acesso rápido" hidden><a href="https://wa.me/5581984132629" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a></div><script type="text/plain" id="font-licenses">
 dm-sans-latin-OFL.txt
 Copyright 2014 The DM Sans Project Authors (https://github.com/googlefonts/dm-fonts)
 
@@ -776,6 +951,21 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
   const header = document.querySelector('.topbar');
   const menu = document.getElementById('mobile-nav');
   const menuButton = document.querySelector('.menu-toggle');
+  const more=document.getElementById('more-toggle');
+  const extras=document.getElementById('more-links');
+  function showExtras(open){
+    extras.hidden=!open;
+    more.setAttribute('aria-expanded', String(open));
+  }
+  more.addEventListener('click',()=>showExtras(extras.hidden));
+  for(const eventName of ['click','focusin']){
+    document.addEventListener(eventName,e=>{
+      if(!extras.hidden && (!more.parentNode.contains(e.target) || (eventName==='click' && e.target.closest('a'))))showExtras(false);
+    });
+  }
+  document.addEventListener('keydown',e=>{
+    if(e.key==='Escape'&&!extras.hidden){showExtras(false);more.focus()}
+  });
   const servicesButton = document.querySelector('.services-toggle');
   const cards = document.getElementById('service-cards');
   const compact = window.matchMedia('(max-width: 800px)');
@@ -825,7 +1015,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     setServices(cards.hidden);
     scheduleActiveLink();
   });
-  mobileMenu.addEventListener('change', () => setMenu(false));
+  mobileMenu.addEventListener('change', () => { setMenu(false);showExtras(false) });
   document.addEventListener('focusin', event => {
     if (!menu.hidden && !header.contains(event.target)) setMenu(false);
   });
@@ -862,6 +1052,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
         else link.removeAttribute('aria-current');
       }
     }
+    more.classList.toggle('current',!!extras.querySelector('[aria-current]'));
     if (dock.hidden === showDock) dock.hidden = !showDock;
   }
   function scheduleActiveLink() {
@@ -934,6 +1125,11 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 })();
 (()=>{
 const el=id=>document.getElementById(id),root=document.documentElement;
+el('read-menu').onclick=()=>{
+  document.querySelector('.menu-toggle').click();
+  el('prefs').focus();
+  el('reading').showModal();
+};
 el('prefs').onclick=()=>el('reading').showModal();
 for(const id of ['scale','dark','simple','still','contrast']){
  const input=el(id);
@@ -946,21 +1142,77 @@ for(const id of ['scale','dark','simple','still','contrast']){
 }
 
 el('copy').onclick=async e=>{try{await navigator.clipboard.writeText(el('prompt').innerText);e.target.textContent='Copiado!'}catch{getSelection().selectAllChildren(el('prompt'));e.target.textContent='Texto selecionado. Use Copiar.'}}
-const quiz=el('quiz'),out=el('result');
-quiz.onchange=()=>out.replaceChildren();
-quiz.onsubmit=e=>{
- e.preventDefault()
- const [goal,level,device,mode,freq]=[...new FormData(quiz).values()]
- const i=quiz.q0.selectedIndex-1,j=quiz.q4.selectedIndex-1
- const plan=i===5?5:i===2&&j===0?3:j===0?-1:j-1
- const offer=plan<0?'Consulta avulsa sob orçamento':Array.from(document.querySelectorAll('.plan'))[plan];
- const title=plan<0?offer:offer.querySelector('h3').textContent+' · '+offer.querySelector('strong').textContent;
- const p=document.createElement('p'),a=document.createElement('a')
- p.textContent='Sugestão: '+(['Inclusão Digital','Aperfeiçoamento Digital','Suporte Técnico','Assessoria Digital','Inteligência Artificial','Workshop'][i])+' — '+title+'. Confirme modalidade e valor com o professor.'
- a.href='https://wa.me/5581984132629?text='+encodeURIComponent('Olá, Prof. Ravell! Meu objetivo é: '+goal+'. Nível: '+level+'. Dispositivo: '+device+'. Atendimento: '+mode+'. Frequência: '+freq+'. Podemos confirmar a sugestão '+title+' e combinar um horário?')
- a.target='_blank';a.rel='noopener noreferrer';a.textContent='Consultar pelo WhatsApp ↗';a.className='button button-purple';out.replaceChildren(p,a)
- if (matchMedia('(max-width: 700px)').matches) requestAnimationFrame(()=>out.scrollIntoView({block:'nearest'}))
+const quiz=el('quiz'),out=el('result'),dockLink=el('dock').querySelector('a');
+const generic=dockLink.href;
+const fields=Array.from(quiz.querySelectorAll('select'));
+const goal=quiz.elements.q0;
+const choiceText=field=>field.selectedOptions[0]?.textContent||'Escolha';
+const topics={basico:'Inclusão Digital',documentos:'Aperfeiçoamento Digital',tecnico:'Suporte Técnico',ajuda:'Assessoria Digital',ia:'Inteligência Artificial'};
+const views=new Map();
+// O seletor nativo mantém teclado e leitor de tela. A camada de texto permite várias linhas.
+for(const field of fields){
+  const wrap=document.createElement('span'),value=document.createElement('span');
+  wrap.className='choice';
+  value.setAttribute('aria-hidden','true');
+  field.replaceWith(wrap);wrap.append(value,field);
+  views.set(field,value);
 }
+function refresh(){
+  const project=goal.value==='projeto',team=goal.value==='equipe';
+  for(const field of fields){
+    const enabled=field===goal || field.name==='q3' ||
+      (project ? field.name==='tipo' : team ? field.name==='tema' : ['q1','q2','q4'].includes(field.name));
+    field.disabled=!enabled;
+    field.closest('label').hidden=!enabled;
+    views.get(field).textContent=choiceText(field);
+  }
+  out.replaceChildren();
+  dockLink.href=generic;dockLink.textContent='WhatsApp ↗';
+}
+quiz.addEventListener('input',refresh);
+quiz.addEventListener('change',refresh);
+window.addEventListener('pageshow',refresh);
+refresh();
+quiz.onsubmit=e=>{
+  e.preventDefault();
+  const g=goal.value,freq=quiz.elements.q4.value;
+  const project=g==='projeto',team=g==='equipe',one=freq==='unico';
+  const id=project?'orcamento-digital':team?'oficina-grupo':!one?freq:
+    g==='tecnico'?'avulso-tecnico':g==='ajuda'?null:'aula-avulsa';
+  const offer=id?el(id):null;
+  const title=offer?offer.querySelector('h3').textContent:'Assessoria avulsa';
+  const price=offer?offer.querySelector('strong').textContent:'Sob consulta';
+  const monthly=!project&&!team&&!one;
+  const service=topics[g]||choiceText(quiz.elements[team?'tema':'tipo']);
+  const summary=title+' · '+price+(monthly?' por mês':'');
+  const answers=fields.filter(field=>!field.disabled).map(field=>
+    field.closest('label').firstChild.textContent+': '+choiceText(field));
+  const message=['Olá, Prof. Ravell! Gostaria de conversar sobre '+service+'.',...answers,
+    'Sugestão: '+summary,project?'Podemos definir o escopo e o prazo?':'Podemos confirmar o valor e a disponibilidade?'].join('\n');
+  function make(tag,text,cls=''){
+    const node=document.createElement(tag);
+    node.textContent=text;node.className=cls;return node;
+  }
+  const card=make('div','','suggestion');
+  card.append(make('p','Sugestão para você','eyebrow'),make('h3',title),make('strong',price+(monthly?' por mês':'')));
+  const description=team?'Confirme o tema, o tamanho do grupo e a data com o professor.':
+    offer?offer.querySelector('p').textContent:'Confirme o valor e a duração da ajuda para a sua tarefa.';
+  card.append(make('p',description));
+  const list=make('ul','');
+  answers.forEach(a=>list.append(make('li',a)));
+  card.append(list,make('p','Você poderá editar a mensagem no WhatsApp antes de enviar.','review-note'));
+  const actions=make('div','','result-actions');
+  const send=make('a',project?'Pedir orçamento no WhatsApp ↗':'Levar resumo ao WhatsApp ↗','button button-purple');
+  send.href=generic+'?text='+encodeURIComponent(message);
+  send.target='_blank';send.rel='noopener noreferrer';
+  const edit=make('button','Rever respostas','button revise');
+  edit.type='button';edit.onclick=()=>{goal.focus({preventScroll:true});quiz.scrollIntoView({block:'start'})};
+  actions.append(send,edit);card.append(actions);
+  out.replaceChildren(card);
+  dockLink.href=send.href;dockLink.textContent='Resumo no WhatsApp ↗';
+  out.focus({preventScroll:true});
+  out.scrollIntoView({block:'nearest'});
+};
 const depoimentos=[]; // Somente relatos autorizados, no formato {nome:"",texto:""}
 for(const d of depoimentos){const p=document.createElement('p');p.textContent=d.texto+' — '+d.nome;el('relatos').append(p);el('depoimentos').hidden=false}
 })();
